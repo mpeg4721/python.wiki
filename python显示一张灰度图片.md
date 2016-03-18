@@ -17,6 +17,8 @@ imagearray = imagearray.reshape(28,28)
 
 imshow(imagearray)
 
+gray()  #设置灰度图
+
 show()
 
 就可以把数据显示出来
